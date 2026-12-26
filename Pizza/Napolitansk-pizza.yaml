@@ -1,0 +1,43 @@
+
+name: Napolitansk pizzadeig
+category: Pizza
+style: Napolitansk
+
+yield:
+  dough_balls: 2
+  weight_per_ball_g: 250
+
+ingredients:
+  flour_g: 300
+  water_g: 195
+  salt_g: 8
+  fresh_yeast_g: 0.3
+
+method:
+  - Rør gjæren ut i vannet.
+  - Tilsett melet gradvis.
+  - Bland inn saltet.
+  - Elt til deigen er jevn og smidig.
+  - La hvile i 20 minutter.
+  - Elt kort ferdig.
+  - La heve tildekket i 1-2 timer.
+  - Del i to emner og form stramme boller.
+  - Sett i hevekasse med lokk.
+  - Kaldhev 12-24 timer i kjøleskap.
+  - Ta ut 2-3 timer før steking.
+
+same_day:
+  fresh_yeast_g: 1.2
+  instructions:
+    - La deigen heve 2-3 timer ved romtemperatur.
+    - Del og form boller.
+    - Etterhev 2-3 timer før steking.
+
+baking:
+  oven: Pizzaovn
+  temperature_c: 400-450
+  instructions:
+    - Strekk deigen forsiktig for hånd.
+    - Bruk lite semola ved utbaking.
+    - Bruk moderat mengde topping.
+    - Roter pizzaen under steking.
